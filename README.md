@@ -1,10 +1,6 @@
 # 👋 Hi! Welcome,
 
-I'm EBZ, skilled and motivated computer programmer and developer, knowledgeable in software/data engineering and data science. Prioritizing to develop high-quality digital solutions. A good communicator and problem solver w/ passion for continuous learning.
-
-## 🌐 Web Portfolio
-
-Check out my web portfolio: 🔗 [ebriancs.github.io/web-portfolio/](https://ebriancs.github.io/web-portfolio/)
+I'm Ebrian, skilled and motivated computer programmer and developer, knowledgeable in software/data engineering and data science. Prioritizing to develop high-quality digital solutions. A good communicator and problem solver w/ passion for continuous learning.
 
 ## 📊 GitHub Statistics
 
