@@ -1,6 +1,6 @@
-# 👋 Hi! Welcome,
+# 👋 Hi! Welcome, I'm Ebrian.
 
-I'm Ebrian, skilled and motivated computer programmer and developer, knowledgeable in software/data engineering and data science. Prioritizing to develop high-quality digital solutions. A good communicator and problem solver w/ passion for continuous learning.
+Skilled and motivated software and data engineer with a passion for problem-solving, communication, and continuous learning.
 
 ## 📊 GitHub Statistics
 
